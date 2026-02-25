@@ -1,0 +1,24 @@
+
+*{box-sizing:border-box;margin:0;padding:0;font-family:Segoe UI,sans-serif}
+body{min-height:100vh;background:url("bg-game.jpg") no-repeat center center fixed;background-size:cover;color:white;display:flex;justify-content:center;align-items:center}
+.screen{width:100%;max-width:1100px;padding:16px;background:rgba(0,0,0,.65);backdrop-filter:blur(10px);border-radius:16px}
+.title{font-size:26px;color:gold;text-align:center;margin-bottom:12px}
+.btn{padding:10px 14px;border-radius:10px;border:none;font-weight:700;cursor:pointer}
+.btn-back{background:crimson;color:white;margin-bottom:10px}
+.table-wrap{overflow:auto;margin-top:10px}
+.table{width:100%;border-collapse:collapse;font-size:14px}
+.table th,.table td{border:1px solid rgba(255,255,255,.15);padding:6px;text-align:center}
+.table th{color:gold}
+.top-green{color:#3cff6b;font-weight:800}
+.top-red{color:#ff4d4d;font-weight:800}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cbtn{padding:8px 10px;border-radius:8px;border:none;font-weight:700;cursor:pointer}
+.c-blue{background:#1d5cff;color:white}
+.c-green{background:#1f9d4e;color:white}
+.c-orange{background:#ff8a00;color:black}
+.c-purple{background:#8e44ad;color:white}
+.c-red{background:#e3173e;color:white}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center}
+.hidden{display:none}
+.modal-box{background:#111;padding:20px;border-radius:12px;width:280px;text-align:center}
+.modal-box input{width:100%;padding:8px;margin-top:8px;margin-bottom:10px}
